@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Acerca_de" translatable="false">Acerca de</string>
+    <string name="Registrar" translatable="false">Registrar</string>
+    <string name="Mostrar_lugares" translatable="false">Mostrar lugares</string>
+    <string name="Salir" translatable="false">Salir</string>
+</resources>

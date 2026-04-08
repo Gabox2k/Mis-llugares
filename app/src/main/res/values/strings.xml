@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name" translatable="false">Mis lugares</string>
+    <string name="Acerca_de">Acerca de</string>
+    <string name="Registrar">Registrar</string>
+    <string name="Mostrar_lugares">Mostrar lugares</string>
+    <string name="Salir">Salir</string>
+</resources>
